@@ -1,5 +1,5 @@
 ## Ex. No: 3  DHCP Configuration Using a Router
-Date:
+
 ________________________________________
 # Objective
 To configure a router to automatically assign IP addresses to client PCs using the Dynamic Host Configuration Protocol (DHCP).
@@ -12,11 +12,8 @@ ________________________________________
 •	Straight-through Ethernet cables<br>
 ________________________________________
 # Network Topology Diagram
-Description:<br>
-•	PC0 and PC1 are connected to Switch0.<br>
-•	Switch0 is connected to Router0 on FastEthernet0/0.<br>
-•	The router acts as a DHCP server for the connected LAN.<br>
-(Insert screenshot of your Packet Tracer setup here)<br>
+<img width="1254" height="1254" alt="ChatGPT Image Aug 28, 2026, 09_24_16 AM" src="https://github.com/user-attachments/assets/f8e1951e-de99-4c01-afad-e4aa7e9c4d0e" />
+
 ________________________________________
 # IP Addressing Table
 Device	Interface	IP Address	Subnet Mask<br>
@@ -62,9 +59,10 @@ Router(dhcp-config)# dns-server 8.8.8.8<br>
 Router(dhcp-config)# exit<br>
 ________________________________________
 # Output (Screenshots)
-•	DHCP IP configuration shown in PC0 and PC1<br>
-•	Router configuration screen<br>
-•	Successful ping test between the two PCs<br>
+<img width="1254" height="1254" alt="ChatGPT Image Aug 28, 2026, 09_24_06 AM" src="https://github.com/user-attachments/assets/3d678af6-38af-4485-a6e4-f04f79622cc4" />
+<img width="696" height="712" alt="WhatsApp Image 2026-08-28 at 09 03 14" src="https://github.com/user-attachments/assets/b0993eb0-5a5b-4c68-ae55-e91192cebc74" />
+
+
 ________________________________________
 # Result
 Successfully configured a DHCP server on the router. PCs were dynamically assigned IP addresses and were able to communicate over the network.
